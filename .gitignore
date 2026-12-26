@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.apkg
+*.state.json
+*.raw.json
+*.log
+generated_cards.txt
+generated_deck.apkg
